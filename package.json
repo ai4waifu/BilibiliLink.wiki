@@ -3,7 +3,7 @@
 		"vuepress": "^0.10.2"
 	},
 	"scripts": {
-		"dev": "vuepress dev docs",
-		"build": "vuepress build docs"
+		"docs:dev": "vuepress dev docs",
+		"docs:build": "vuepress build docs"
 	}
 }
