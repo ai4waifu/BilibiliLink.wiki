@@ -1,29 +1,25 @@
 ---
 home: true
 actionText: Get Started →
-actionLink: /zh/start/
-footer: MIT Licensed | Copyright © 2018-present Evan You
+actionLink: /Start/
+footer: MIT Licensed | Copyright © 2018-present GalAster
 ---
 
-
-Welcome to the BilibiliLink wiki!
-
-
-
-
-### As Easy as 1, 2, 3
+### 一键安装
 
 ```mma
 PacletInstall["BilibilliLink","Site"->"http://math.owo.site/"]
 ```
 
-当然更新和安装也是一键搞定
+当然更新和卸载也是一键搞定
 
 ```mma
 PacletUpdate["BilibilliLink","Site"->"http://math.owo.site/"]
 PacletUninstall["BilibilliLink"]
 ```
 
-::: warning COMPATIBILITY NOTE
-VuePress requires Node.js >= 8.
+::: warning 兼容性要求
+[![Release Vision](https://img.shields.io/badge/release-v0.3.x-ff69b4.svg)](https://github.com/Moe-Net/BilibiliLink/releases)
+[![Mathematica](https://img.shields.io/badge/Mathematica-%3E%3D11.3-brightgreen.svg)](https://www.wolfram.com/mathematica/)
+[![Mathematica](https://img.shields.io/badge/Encode-UTF8-red.svg)](https://www.wolfram.com/mathematica/)
 :::

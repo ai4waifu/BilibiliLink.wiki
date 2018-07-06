@@ -1,33 +1,7 @@
-## Install
-
-在开始一切使用之前, 请务必检查编码, 运行如下代码能自动纠正编码.
-```mma
-If[$CharacterEncoding=!="UTF-8",
-	$CharacterEncoding="UTF-8";
-	Print[{
-		Style["$CharacterEncoding has changed to UTF-8 to avoid problems.",Red],
-		Style["Because BilibiliLink only works under UTF-8"]
-	}//TableForm];
-	st=OpenAppend[FindFile["init.m"]];
-	WriteString[st,"$CharacterEncoding=\"UTF-8\";"];
-	Close[st];
-];
-```
-如果你已经安装了用户版, 那么请卸掉以免造成干扰.
-
-接着打开如下或任意 `$Path` 目录
-```mma
-SystemOpen[FileNameJoin@{$UserBaseDirectory, "Applications"}]
-```
-接着使用git下载以下, 或任意fork项目即可
-```sh
-git clone git@github.com:Moe-Net/BilibiliLink.git --depth 1
-```
-
-使用 `git pull` 同步, 使用`rm -rf BilibiliLink`命令删除即可卸载.
-
 ---
+
 ## Test
+
 BBLink对于单个单位使用函数(Function)操作, 对于多个单位使用对象(Object)操作. 例如对于单个视频, 有一系列的函数接收vid并返回相应的返回值, 而对于多个视频则采用BilibiliVideoSectionObject对象来封装.
 
 面对对象的部分通常名字相当长, 但是不用担心, 一般不需要手动操作那个部分, BBLink 提供了一些UI来简化操作.

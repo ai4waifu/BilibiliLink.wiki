@@ -1,15 +1,9 @@
 module.exports = {
 	dest: 'BBLink',
 	locales: {
-		'/en/': {
-			lang: 'en-US',
-			title: 'BBLink',
-			description: 'Vue-powered Static Site Generator'
-		},
-		'/zh/': {
+		'/': {
 			lang: 'zh-CN',
-			title: 'BBLink',
-			description: 'Bilibili 下行链路'
+			title: 'BBLink'
 		}
 	},
 	serviceWorker: true,
@@ -27,10 +21,8 @@ module.exports = {
 		sidebar: [
 			{
 				title: 'Introduce',
-				collapsable: false,
 				children: [
-					'/zh/start/Readme',
-					'/zh/start/Design'
+					'/Start/'
 				]
 			},
 			{
