@@ -2,7 +2,7 @@
 home: true
 actionText: Get Started →
 actionLink: /Start/
-footer: MIT Licensed | Copyright © 2018-present GalAster
+footer: MPL2.0 Licensed | Copyright © 2018-2018 GalAster
 ---
 
 ### 一键安装
