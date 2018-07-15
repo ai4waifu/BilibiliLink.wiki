@@ -3,12 +3,12 @@
 如果你是开发者, 那么按照如下方式安装, 同时卸载用户版, 以免造成干扰.
 
 接着打开如下或任意 `$Path` 目录
-```mma
+```haskell
 PacletUninstall["BilibilliLink"]
 SystemOpen[FileNameJoin@{$UserBaseDirectory, "Applications"}]
 ```
 接着使用git下载以下, 或任意fork项目即可
-```sh
+```shell
 git clone git@github.com:Moe-Net/BilibiliLink.git --depth 1
 ```
 
@@ -18,7 +18,7 @@ git clone git@github.com:Moe-Net/BilibiliLink.git --depth 1
 
 在开始一切之前, 请务必检查编码, 运行如下代码自动纠正编码.
 
-```mma
+```haskell
 If[$CharacterEncoding=!="UTF-8",
 	$CharacterEncoding="UTF-8";
 	Print[{

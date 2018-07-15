@@ -15,22 +15,23 @@ module.exports = {
 			lineNumbers: true,
 			config: md => {
 				// 使用更多的 markdown-it 插件!
-				md.use(require('markdown-it-highlightjs'))
+				md.set({breaks: true});
+				md.use(require('markdown-it-xxx'))
 			}
 		},
 		sidebar: [
 			{
-				title: 'Introduce',
+				title: '简介',
 				children: [
-					'/Start/'
+					'/Start/Readme.md',
+					'/Start/Design.md'
 				]
 			},
 			{
-				title: 'Photos',
-				children: [
-
-				]
+				title: '全站爬虫',
+				children: []
 			}
 		]
 	}
-};
+}
+;

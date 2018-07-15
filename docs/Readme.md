@@ -7,13 +7,13 @@ footer: MIT Licensed | Copyright © 2018-present GalAster
 
 ### 一键安装
 
-```mma
+```haskell
 PacletInstall["BilibilliLink","Site"->"http://math.owo.site/"]
 ```
 
 当然更新和卸载也是一键搞定
 
-```mma
+```haskell
 PacletUpdate["BilibilliLink","Site"->"http://math.owo.site/"]
 PacletUninstall["BilibilliLink"]
 ```
